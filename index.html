@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HBO Max — Clone com Animações em HTML e CSS</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Navegação -->
+  <nav class="menu">
+    <a href="#" class="menu__logo" aria-label="HBO Max">
+      <span>HBO</span><span class="menu__logo-max">MAX</span>
+    </a>
+    <div class="menu__actions">
+      <a href="#planos" class="menu__link">Entrar</a>
+      <a href="#planos" class="btn btn--gradient btn--small">Assine agora</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="header">
+    <div class="header__content">
+      <div class="header__channels" aria-label="Marcas disponíveis">
+        <span class="channel-badge">HBO</span>
+        <span class="channel-badge">DC</span>
+        <span class="channel-badge">WB</span>
+        <span class="channel-badge">CN</span>
+        <span class="channel-badge">MAX</span>
+      </div>
+
+      <h1 class="header__title">
+        <span class="header__title--light">Curta as melhores histórias</span>
+        Para todo mundo
+      </h1>
+
+      <div class="divider"></div>
+
+      <div class="offer">
+        <p>Assinaturas a partir de</p>
+        <p class="offer__price">R$ 14,15 <span>/mês*</span></p>
+      </div>
+
+      <a href="#planos" class="btn btn--gradient btn--wiggle">Assine agora</a>
+      <p class="text-small">*aplicável ao plano anual com o pagamento antecipado.</p>
+    </div>
+  </header>
+
+  <main>
+    <!-- Planos -->
+    <section id="planos" class="subscription container">
+      <h2 class="section-title">Conheça nossos planos e economize na assinatura trimestral ou anual com o pagamento antecipado.</h2>
+
+      <div class="plans-grid">
+        <article class="plan-card">
+          <div class="plan-card__header">
+            <h3>Mobile</h3>
+            <p class="plan-card__price">R$ 19,90 <span>/mês</span></p>
+          </div>
+          <ul class="plan-card__list">
+            <li>Aproveite em smartphones e tablets, onde quiser.</li>
+            <li>Assista em 1 tela por vez.</li>
+            <li>Tenha conteúdo em resolução adaptada para cada dispositivo.</li>
+            <li>Baixe suas séries e filmes favoritos e assista offline.</li>
+          </ul>
+          <a href="#catalogo" class="btn btn--gradient">Escolher o plano Mobile</a>
+        </article>
+
+        <article class="plan-card plan-card--featured">
+          <div class="plan-card__header">
+            <h3>Multitelas</h3>
+            <p class="plan-card__price">R$ 27,90 <span>/mês</span></p>
+          </div>
+          <ul class="plan-card__list">
+            <li>Aproveite em todos os seus dispositivos.</li>
+            <li>Chromecast e Airplay disponíveis.</li>
+            <li>Assista em até 3 telas ao mesmo tempo.</li>
+            <li>Tenha conteúdo em alta definição, com qualidade 4K.</li>
+            <li>Baixe suas séries e filmes favoritos e assista offline.</li>
+            <li>Crie até 5 perfis diferentes.</li>
+          </ul>
+          <a href="#catalogo" class="btn btn--gradient">Escolher o plano Multitelas</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Catálogo -->
+    <section id="catalogo" class="contents container">
+      <h2 class="section-title">Descubra novos universos</h2>
+      <div class="contents-grid">
+        <article class="content-card card-hbo">
+          <div class="content-card__overlay">
+            <span class="content-card__tag">HBO Originals</span>
+            <h3>Dramas Premiados</h3>
+          </div>
+        </article>
+        <article class="content-card card-max">
+          <div class="content-card__overlay">
+            <span class="content-card__tag">Max Originals</span>
+            <h3>Séries Exclusivas</h3>
+          </div>
+        </article>
+        <article class="content-card card-wb">
+          <div class="content-card__overlay">
+            <span class="content-card__tag">Warner Bros.</span>
+            <h3>Cinema em Casa</h3>
+          </div>
+        </article>
+        <article class="content-card card-dc">
+          <div class="content-card__overlay">
+            <span class="content-card__tag">DC Universe</span>
+            <h3>Heróis e Vilões</h3>
+          </div>
+        </article>
+        <article class="content-card card-cn">
+          <div class="content-card__overlay">
+            <span class="content-card__tag">Cartoon Network</span>
+            <h3>Animações</h3>
+          </div>
+        </article>
+        <article class="content-card card-ucl">
+          <div class="content-card__overlay">
+            <span class="content-card__tag">Ao Vivo</span>
+            <h3>Grandes Campeonatos</h3>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <div class="footer__links">
+      <a href="#planos">Agora na HBO Max</a>
+      <a href="#catalogo">Em breve</a>
+      <a href="#catalogo">Filme em destaque</a>
+      <a href="#catalogo">Séries</a>
+      <a href="#planos">Ajuda</a>
+    </div>
+    <p class="text-small">© 2026 Projeto educacional — Formação CSS Web Developer.</p>
+  </footer>
+</body>
+</html>
