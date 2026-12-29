@@ -1,142 +1,238 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HBO Max — Clone com Animações em HTML e CSS</title>
-  <link rel="stylesheet" href="assets/css/style.css">
-</head>
-<body>
-  <!-- Navegação -->
-  <nav class="menu">
-    <a href="#" class="menu__logo" aria-label="HBO Max">
-      <span>HBO</span><span class="menu__logo-max">MAX</span>
-    </a>
-    <div class="menu__actions">
-      <a href="#planos" class="menu__link">Entrar</a>
-      <a href="#planos" class="btn btn--gradient btn--small">Assine agora</a>
-    </div>
-  </nav>
-
-  <!-- Hero -->
-  <header class="header">
-    <div class="header__content">
-      <div class="header__channels" aria-label="Marcas disponíveis">
-        <span class="channel-badge">HBO</span>
-        <span class="channel-badge">DC</span>
-        <span class="channel-badge">WB</span>
-        <span class="channel-badge">CN</span>
-        <span class="channel-badge">MAX</span>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="assets/css/index.css" />
+    <title>HBO Max</title>
+  </head>
+  <body>
+    <nav class="menu">
+      <a href="index.html" class="menu__logo">
+        <img
+          src="assets/images/hbo-logo.svg"
+          alt="Logotipo HBOMax com o nome da marca"
+          class="menu__logo-image"
+        />
+      </a>
+      <div>
+        <a href="signIn.html" class="menu__item">Entrar</a>
+        <a href="#subscription" class="menu__item menu__item--button button">
+          Assine Agora
+        </a>
       </div>
-
-      <h1 class="header__title">
-        <span class="header__title--light">Curta as melhores histórias</span>
-        Para todo mundo
-      </h1>
-
-      <div class="divider"></div>
-
-      <div class="offer">
-        <p>Assinaturas a partir de</p>
-        <p class="offer__price">R$ 14,15 <span>/mês*</span></p>
+    </nav>
+    <header class="header">
+      <div class="header__content">
+        <div class="header__channels">
+          <img class="header__channel" src="assets/images/hbo.png" alt="HBO" />
+          <img class="header__channel" src="assets/images/dc.png" alt="DC" />
+          <img
+            class="header__channel"
+            src="assets/images/wb.png"
+            alt="Warner Bross"
+          />
+          <img
+            class="header__channel"
+            src="assets/images/cartoon-network_neutral.png"
+            alt="Cartoon Network"
+          />
+          <img
+            class="header__channel"
+            src="assets/images/max_originals.png"
+            alt="Max Originals"
+          />
+        </div>
+        <h1 class="header__title">
+          <span class="header__title--light">Curta as melhores histórias</span>
+          Para todo mundo
+        </h1>
+        <div class="divider"></div>
+        <div class="offer">
+          <p>Assinaturas a partir de</p>
+          <p class="offer__price">
+            R$14,15 <span class="offer__price--small">/mês*</span>
+          </p>
+        </div>
+        <a href="#subscription" class="button button--gradient header__button">
+          Assine agora
+        </a>
+        <p class="text--small">
+          *aplicável ao plano anual com o pagamento antecipado.
+        </p>
       </div>
+    </header>
 
-      <a href="#planos" class="btn btn--gradient btn--wiggle">Assine agora</a>
-      <p class="text-small">*aplicável ao plano anual com o pagamento antecipado.</p>
-    </div>
-  </header>
+    <main>
+      <section id="subscription" class="subscription">
+        <div class="container">
+          <h2 class="title">
+            Conheça nossos planos e economize na assinatura trimestral ou anual
+            com o pagamento antecipado.
+          </h2>
+          <div class="subscription__plans">
+            <div class="subscription__card">
+              <div>
+                <div class="subscription__plan">
+                  <h3>Mobile</h3>
+                  <p class="subscription__price">
+                    R$ 19,90 <span class="text--small">/mês</span>
+                  </p>
+                </div>
 
-  <main>
-    <!-- Planos -->
-    <section id="planos" class="subscription container">
-      <h2 class="section-title">Conheça nossos planos e economize na assinatura trimestral ou anual com o pagamento antecipado.</h2>
+                <ul class="subscription__goals">
+                  <li class="subscription__description">
+                    Aproveite em smartphones e tablets, onde quiser.
+                  </li>
+                  <li class="subscription__description">
+                    Assista em 1 tela por vez.
+                  </li>
+                  <li class="subscription__description">
+                    Tenha conteúdo em resolução adaptada para cada dispositivo.
+                  </li>
+                  <li class="subscription__description">
+                    Baixe suas séries e filmes favoritos, assista onde e quando
+                    quiser.
+                  </li>
+                </ul>
+              </div>
+              <button class="button button--gradient">
+                Escolher o Plano Mobile
+              </button>
+            </div>
 
-      <div class="plans-grid">
-        <article class="plan-card">
-          <div class="plan-card__header">
-            <h3>Mobile</h3>
-            <p class="plan-card__price">R$ 19,90 <span>/mês</span></p>
+            <div class="subscription__card">
+              <div>
+                <div class="subscription__plan">
+                  <h3>Multitelas</h3>
+                  <p class="subscription__price">
+                    R$ 27,90 <span class="text--small">/mês</span>
+                  </p>
+                </div>
+
+                <ul>
+                  <li class="subscription__description">
+                    Aproveite em todos os seus dispositivos.
+                  </li>
+                  <li class="subscription__description">
+                    Chromecast e Airplay disponíveis.
+                  </li>
+                  <li class="subscription__description">
+                    Assista em até 3 telas ao mesmo tempo.
+                  </li>
+                  <li class="subscription__description">
+                    Tenha conteúdo em alta definição, com qualidade 4K.
+                  </li>
+                  <li class="subscription__description">
+                    Baixe suas séries e filmes favoritos, assista onde e quando
+                    quiser.
+                  </li>
+                  <li class="subscription__description">
+                    Crie até 5 perfis diferentes.
+                  </li>
+                </ul>
+              </div>
+              <button class="button button--gradient">
+                Escolher o Plano Multitelas
+              </button>
+            </div>
           </div>
-          <ul class="plan-card__list">
-            <li>Aproveite em smartphones e tablets, onde quiser.</li>
-            <li>Assista em 1 tela por vez.</li>
-            <li>Tenha conteúdo em resolução adaptada para cada dispositivo.</li>
-            <li>Baixe suas séries e filmes favoritos e assista offline.</li>
-          </ul>
-          <a href="#catalogo" class="btn btn--gradient">Escolher o plano Mobile</a>
-        </article>
+        </div>
+      </section>
 
-        <article class="plan-card plan-card--featured">
-          <div class="plan-card__header">
-            <h3>Multitelas</h3>
-            <p class="plan-card__price">R$ 27,90 <span>/mês</span></p>
+      <section id="contents" class="contents container">
+        <h2 class="title">Descubra novos universos</h2>
+        <div class="contents__container">
+          <div class="contents__card">
+            <img
+              class="contents__image"
+              src="assets/images/hbo-default_0.webp"
+              alt="HBO"
+            />
           </div>
-          <ul class="plan-card__list">
-            <li>Aproveite em todos os seus dispositivos.</li>
-            <li>Chromecast e Airplay disponíveis.</li>
-            <li>Assista em até 3 telas ao mesmo tempo.</li>
-            <li>Tenha conteúdo em alta definição, com qualidade 4K.</li>
-            <li>Baixe suas séries e filmes favoritos e assista offline.</li>
-            <li>Crie até 5 perfis diferentes.</li>
-          </ul>
-          <a href="#catalogo" class="btn btn--gradient">Escolher o plano Multitelas</a>
-        </article>
+          <div class="contents__card">
+            <img
+              class="contents__image"
+              src="assets/images/MAX-Default.webp"
+              alt="Max Originals"
+            />
+          </div>
+          <div class="contents__card">
+            <img
+              class="contents__image"
+              src="assets/images/DC_Default.webp"
+              alt="DC"
+            />
+          </div>
+          <div class="contents__card">
+            <img
+              class="contents__image"
+              src="assets/images/WB-Default.webp"
+              alt="Warner Bross"
+            />
+          </div>
+          <div class="contents__card">
+            <img
+              class="contents__image"
+              src="assets/images/CN-Default.webp"
+              alt="Cartoon Network"
+            />
+          </div>
+          <div class="contents__card">
+            <img
+              class="contents__image"
+              src="assets/images/UCL-Default.webp"
+              alt="UEFA Champions League"
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer container">
+      <div>
+        <a class="footer__link" href="https://www.hbomax.com/br/pt/sitemap">
+          Agora na HBO Max
+        </a>
+        <a class="footer__link" href="https://www.hbomax.com/br/pt/coming-soon">
+          Em breve
+        </a>
+        <a class="footer__link" href="https://www.hbomax.com/br/pt/feature">
+          Filme em destaque
+        </a>
+        <a class="footer__link" href="https://www.hbomax.com/br/pt/series"
+          >Séries</a
+        >
+        <a class="footer__link" href="https://help.hbomax.com/br">Ajuda</a>
       </div>
-    </section>
-
-    <!-- Catálogo -->
-    <section id="catalogo" class="contents container">
-      <h2 class="section-title">Descubra novos universos</h2>
-      <div class="contents-grid">
-        <article class="content-card card-hbo">
-          <div class="content-card__overlay">
-            <span class="content-card__tag">HBO Originals</span>
-            <h3>Dramas Premiados</h3>
-          </div>
-        </article>
-        <article class="content-card card-max">
-          <div class="content-card__overlay">
-            <span class="content-card__tag">Max Originals</span>
-            <h3>Séries Exclusivas</h3>
-          </div>
-        </article>
-        <article class="content-card card-wb">
-          <div class="content-card__overlay">
-            <span class="content-card__tag">Warner Bros.</span>
-            <h3>Cinema em Casa</h3>
-          </div>
-        </article>
-        <article class="content-card card-dc">
-          <div class="content-card__overlay">
-            <span class="content-card__tag">DC Universe</span>
-            <h3>Heróis e Vilões</h3>
-          </div>
-        </article>
-        <article class="content-card card-cn">
-          <div class="content-card__overlay">
-            <span class="content-card__tag">Cartoon Network</span>
-            <h3>Animações</h3>
-          </div>
-        </article>
-        <article class="content-card card-ucl">
-          <div class="content-card__overlay">
-            <span class="content-card__tag">Ao Vivo</span>
-            <h3>Grandes Campeonatos</h3>
-          </div>
-        </article>
+      <p class="text--small footer__legal">
+        © 2022 WarnerMedia Direct Latin America, LLC. Todos os direitos
+        reservados. HBO Max é usado sob licença.
+      </p>
+      <div class="footer__social">
+        <a
+          href="https://www.facebook.com/HBOMaxBr/"
+          class="footer__social-link"
+        >
+          <img src="assets/images/fb_0.png" alt="Facebook" />
+        </a>
+        <a href="https://twitter.com/HBOMaxBR" class="footer__social-link">
+          <img src="assets/images/twitter_0.png" alt="Twitter" />
+        </a>
+        <a
+          href="https://www.instagram.com/hbomaxbr/"
+          class="footer__social-link"
+        >
+          <img src="assets/images/instagram_0.png" alt="Instagram" />
+        </a>
+        <a
+          href="https://www.youtube.com/c/hbomaxbr"
+          class="footer__social-link"
+        >
+          <img src="assets/images/youtube_0.png" alt="Youtube" />
+        </a>
       </div>
-    </section>
-  </main>
-
-  <footer class="footer container">
-    <div class="footer__links">
-      <a href="#planos">Agora na HBO Max</a>
-      <a href="#catalogo">Em breve</a>
-      <a href="#catalogo">Filme em destaque</a>
-      <a href="#catalogo">Séries</a>
-      <a href="#planos">Ajuda</a>
-    </div>
-    <p class="text-small">© 2026 Projeto educacional — Formação CSS Web Developer.</p>
-  </footer>
-</body>
+    </footer>
+  </body>
 </html>
